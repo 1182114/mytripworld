@@ -89,7 +89,7 @@ export function mapContent(docs: RawDoc[]): Content {
   const s = one("siteSettings", "Site settings");
   const phone = need(str(s.phone), "Site settings → Main phone number");
   const telHref = (n: string) => `tel:${n.replace(/[^+\d]/g, "")}`;
-  const social = (s.social ?? {}) as Obj;
+  const social: Obj = { instagram: "https://www.instagram.com/mytripworld.official/", ...((s.social ?? {}) as Obj) };
   const rating = (s.justdialRating ?? {}) as Obj;
   const popup = (s.welcomePopup ?? {}) as Obj;
   const popupImage = popup.enabled === true ? image(popup.image, "Site settings → Welcome popup photo") : undefined;

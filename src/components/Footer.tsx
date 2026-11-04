@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { getContent, whatsappLink } from "@/lib/content";
 import { nav } from "@/lib/site";
-import { FacebookIcon, MailIcon, PhoneIcon, PinIcon, WhatsAppIcon } from "./icons";
+import { FacebookIcon, InstagramIcon, MailIcon, PhoneIcon, PinIcon, WhatsAppIcon } from "./icons";
 import { Pic } from "./Pic";
 import { UspStrip } from "./UspStrip";
 
@@ -102,7 +102,7 @@ export async function Footer() {
                 </li>
               ))}
             </ul>
-            <div className="mt-6 flex gap-3">
+            <div className="mt-6 flex flex-wrap gap-3">
               <a href={whatsappLink(contact)} target="_blank" rel="noopener" aria-label="Chat on WhatsApp" className={round}>
                 <WhatsAppIcon className="h-5 w-5" />
               </a>
@@ -111,7 +111,12 @@ export async function Footer() {
                   <FacebookIcon className="h-5 w-5" />
                 </a>
               )}
-              {(["instagram", "youtube", "googleBusiness", "tripadvisor"] as const).map((k) =>
+              {settings.social.instagram && (
+                <a href={settings.social.instagram} target="_blank" rel="noopener noreferrer" aria-label={`${settings.name} on Instagram`} className={round}>
+                  <InstagramIcon className="h-5 w-5" />
+                </a>
+              )}
+              {(["youtube", "googleBusiness", "tripadvisor"] as const).map((k) =>
                 settings.social[k] ? (
                   <a key={k} href={settings.social[k]} target="_blank" rel="noopener" className={`${round} w-auto px-3 text-xs font-bold`}>
                     {k === "googleBusiness" ? "Google" : k.charAt(0).toUpperCase() + k.slice(1)}
