@@ -2,7 +2,7 @@
 
 import { useEffect, useRef, useState } from "react";
 
-const storageKey = "mtw-welcome-seen-ny2027";
+const storageKey = "mtw-welcome-seen-ny2027-v2";
 const quietDays = 7;
 
 type Props = { src: string; srcSet?: string; alt: string; width?: number; height?: number; href: string };
@@ -16,6 +16,8 @@ type Props = { src: string; srcSet?: string; alt: string; width?: number; height
 // main content. Opened on a timer alone, it was measured as a 7-second page load.
 export function WelcomePopup({ src, srcSet, alt, width, height, href }: Props) {
   const [open, setOpen] = useState(false);
+  // Width and height are unknown for some posters, so the real shape is read once the image loads.
+  const [landscape, setLandscape] = useState<boolean | undefined>(width && height ? width > height : undefined);
   const dialog = useRef<HTMLDialogElement>(null);
 
   useEffect(() => {
@@ -69,7 +71,7 @@ export function WelcomePopup({ src, srcSet, alt, width, height, href }: Props) {
 
   if (!open) return null;
   const close = () => dialog.current?.close();
-  const wide = Boolean(width && height && width > height);
+  const wide = landscape ?? false;
 
   return (
     <dialog
@@ -77,11 +79,13 @@ export function WelcomePopup({ src, srcSet, alt, width, height, href }: Props) {
       aria-label={alt}
       onClose={() => setOpen(false)}
       onClick={(e) => e.target === dialog.current && close()}
-      className="welcome-popup fixed inset-0 m-auto max-h-[80vh] max-w-[90vw] overflow-visible rounded-3xl bg-transparent p-0 shadow-[0_40px_80px_-30px_rgba(0,0,0,0.7)] backdrop:bg-ink/70 backdrop:backdrop-blur-sm"
+      className="welcome-popup fixed inset-0 m-auto max-h-[92vh] max-w-[96vw] overflow-visible rounded-3xl bg-transparent p-0 shadow-[0_40px_80px_-30px_rgba(0,0,0,0.7)] backdrop:bg-ink/70 backdrop:backdrop-blur-sm"
     >
       <a href={href} onClick={close} className="block overflow-hidden rounded-3xl">
         {/* eslint-disable-next-line @next/next/no-img-element -- static export: the image CDN does the resizing */}
-        <img src={src} srcSet={srcSet} sizes={wide ? "(min-width: 720px) 640px, 90vw" : "(min-width: 640px) 440px, 90vw"} alt={alt} width={width} height={height} decoding="async" className={`block h-auto max-h-[80vh] w-auto ${wide ? "max-w-[min(90vw,640px)]" : "max-w-[min(90vw,440px)]"}`} />
+        <img src={src} srcSet={srcSet} sizes={wide ? "(min-width: 1200px) 1100px, 96vw" : "(min-width: 640px) 440px, 90vw"} alt={alt} width={width} height={height} decoding="async"
+          onLoad={(e) => setLandscape(e.currentTarget.naturalWidth > e.currentTarget.naturalHeight)}
+          className={wide ? "block h-auto w-[min(96vw,1100px,calc(88vh*1.333))] max-w-none" : "block h-auto max-h-[80vh] w-auto max-w-[min(90vw,440px)]"} />
       </a>
       <button
         type="button"

@@ -15,8 +15,8 @@ export function applySettingsUpdates(docs: RawDoc[]): RawDoc[] {
         ...popup,
         image: {
           _type: "image",
-          alt: "My Trip World New Year Blockbuster Sale, holidays for 2027: flight, hotel and transport in one offer price, starting from ₹39,999 for Vietnam, Singapore, Bali and a Europe cruise.",
-          _sanityAsset: "image@file://{{ROOT}}/public/promos/new-year-blockbuster-popup.jpg",
+          alt: "My Trip World New Year 2027 Blockbuster Sale: flight, hotel and transport in one offer price, starting from ₹39,999 for Vietnam, Singapore, Bali and Europe.",
+          _sanityAsset: "image@file://{{ROOT}}/public/promos/new-year-popup-2027-v2.jpg",
         },
         link: "/tour-packages/",
       },
