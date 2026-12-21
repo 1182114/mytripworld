@@ -9,8 +9,7 @@ import { nav } from "@/lib/site";
 import { ArrowIcon, PhoneIcon, WhatsAppIcon } from "./icons";
 import { Pic } from "./Pic";
 
-// Site header: airy and transparent over the hero photo, condensing into a slim
-// frosted bar once the page is scrolled.
+// Keep navigation readable over every hero photo, and condense it on scroll.
 export function HeaderClient({ contact, logo }: { contact: Contact; logo: Img }) {
   const pathname = usePathname();
   const [scrolled, setScrolled] = useState(false);
@@ -50,12 +49,8 @@ export function HeaderClient({ contact, logo }: { contact: Contact; logo: Img })
 
   return (
     <header className="fixed inset-x-0 top-0 z-50 text-ink">
-      {/* Soft scrim so the logo and menu stay readable over any photo */}
-      <div className={`pointer-events-none absolute inset-x-0 top-0 h-32 bg-gradient-to-b from-white/85 via-white/45 to-transparent transition-opacity duration-500 ${compact ? "opacity-0" : "opacity-100"}`} />
       <div
-        className={`absolute inset-0 border-b transition-all duration-500 ${
-          compact ? "border-ink/10 bg-white/85 shadow-[0_14px_40px_-22px_rgba(28,39,82,0.45)] backdrop-blur-xl backdrop-saturate-150" : "border-transparent bg-transparent"
-        }`}
+        className="absolute inset-0 border-b border-ink/10 bg-white shadow-[0_8px_28px_-18px_rgba(28,39,82,0.45)]"
       />
 
       <div className={`container-x relative flex items-center justify-between gap-4 xl:gap-6 transition-[height] duration-500 ${compact ? "h-[4.25rem]" : "h-[4.75rem] md:h-24"}`}>
@@ -71,7 +66,7 @@ export function HeaderClient({ contact, logo }: { contact: Contact; logo: Img })
                 key={item.href}
                 href={item.href}
                 aria-current={active ? "page" : undefined}
-                className={`group relative whitespace-nowrap px-3 py-2 text-[0.92rem] tracking-[0.01em] transition-colors hover:text-ink-soft ${active ? "font-extrabold text-ink-soft" : "font-semibold text-ink/85"}`}
+                className={`group relative whitespace-nowrap px-3 py-2 text-[0.92rem] tracking-[0.01em] transition-colors hover:text-ink-soft ${active ? "font-extrabold text-ink-soft" : "font-semibold text-ink"}`}
               >
                 {item.label}
                 <span
