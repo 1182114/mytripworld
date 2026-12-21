@@ -2,7 +2,7 @@
 
 import { useEffect, useRef, useState } from "react";
 
-const storageKey = "mtw-welcome-seen-ny2027-v2";
+const storageKey = "mtw-welcome-seen-ny2027-v4";
 const quietDays = 7;
 
 type Props = { src: string; srcSet?: string; alt: string; width?: number; height?: number; href: string };
