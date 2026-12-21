@@ -16,7 +16,7 @@ export function applySettingsUpdates(docs: RawDoc[]): RawDoc[] {
         image: {
           _type: "image",
           alt: "My Trip World New Year Blockbuster Sale: start 2027 with a trip abroad. Packages from ₹39,999 for Vietnam, Singapore, Malaysia, Thailand, Bali and a Europe MSC cruise.",
-          _sanityAsset: "image@file://{{ROOT}}/public/promos/new-year-sale-popup.jpg",
+          _sanityAsset: "image@file://{{ROOT}}/public/promos/new-year-sale-popup-2027.jpg",
         },
         link: "/tour-packages/",
       },
