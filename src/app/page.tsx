@@ -66,7 +66,7 @@ export default async function Home() {
           <Pic img={home.heroImage} priority sizes="100vw" className="h-full w-full object-cover object-[62%_center] lg:object-center" />
           <HeroVideo />
         </div>
-        <div className="absolute inset-0 -z-10 bg-gradient-to-b from-white/35 via-transparent to-ink/35" />
+        <div className="absolute inset-0 -z-10 bg-gradient-to-b from-white/20 via-transparent to-ink/30" />
 
         <div className="container-x flex flex-col pb-8 pt-24 md:pb-10 md:pt-32 lg:min-h-[min(100svh,48rem)]">
           {/* Frosted panel: headline, intro and the two signature benefits */}
