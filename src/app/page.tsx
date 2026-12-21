@@ -4,6 +4,7 @@ import { CtaBand } from "@/components/CtaBand";
 import { EnquiryForm } from "@/components/EnquiryForm";
 import { Faq } from "@/components/Faq";
 import { HeroSearch, type SearchDestination } from "@/components/HeroSearch";
+import { HeroVideo } from "@/components/HeroVideo";
 import { ArrowIcon, NamedIcon, TagIcon } from "@/components/icons";
 import { CountUp } from "@/components/CountUp";
 import { PackageCard } from "@/components/PackageCard";
@@ -63,6 +64,7 @@ export default async function Home() {
       <section className="relative isolate z-10 bg-ink-soft">
         <div className="absolute inset-0 -z-20 overflow-hidden">
           <Pic img={home.heroImage} priority sizes="100vw" className="h-full w-full object-cover object-[62%_center] lg:object-center" />
+          <HeroVideo />
         </div>
         <div className="absolute inset-0 -z-10 bg-gradient-to-b from-white/35 via-transparent to-ink/35" />
 
