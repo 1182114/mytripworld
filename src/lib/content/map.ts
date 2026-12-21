@@ -36,6 +36,10 @@ function image(v: unknown, what: string, fallbackAlt = ""): Img | undefined {
 
   const ref = str((o.asset as Obj | undefined)?._ref);
   if (!ref) return undefined;
+  // Replace the old travel-planning stock photo wherever it is still used.
+  if (ref === "image-58e2686ca7936b225fb7e260d2886e692c26b31c-1600x1264-jpg") {
+    return { src: "/photos/travel-sunset.jpg", alt: "Travellers enjoying a sunset on the beach", width: 1600, height: 900, cdn: false };
+  }
   const m = /^image-([a-f0-9]+)-(\d+)x(\d+)-(\w+)$/.exec(ref);
   if (!m) throw new Error(`Content problem: ${what} has an unreadable image reference (${ref}).`);
   const hotspot = o.hotspot as { x?: number; y?: number } | undefined;
