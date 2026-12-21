@@ -40,6 +40,9 @@ function image(v: unknown, what: string, fallbackAlt = ""): Img | undefined {
   if (ref === "image-58e2686ca7936b225fb7e260d2886e692c26b31c-1600x1264-jpg") {
     return { src: "/photos/travel-sunset.jpg", alt: "Travellers enjoying a sunset on the beach", width: 1600, height: 900, cdn: false };
   }
+  if (ref === "image-01ebce0f049faa1a9c76177bb1fd1f82c94413de-1600x1067-jpg") {
+    return { src: "/photos/singapore-skyline.jpg", alt: "Singapore skyline and Marina Bay at night", width: 1600, height: 877, cdn: false };
+  }
   const m = /^image-([a-f0-9]+)-(\d+)x(\d+)-(\w+)$/.exec(ref);
   if (!m) throw new Error(`Content problem: ${what} has an unreadable image reference (${ref}).`);
   const hotspot = o.hotspot as { x?: number; y?: number } | undefined;
