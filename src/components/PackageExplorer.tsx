@@ -74,8 +74,9 @@ export function PackageExplorer({ packages, contact, chip }: { packages: Package
 
       {(month || travellers || type) && (
         <p className="mt-5 text-sm text-muted">
-          Planning {type ? <strong className="text-ink">a {type.toLowerCase()} </strong> : null}for{travellers && <strong className="text-ink"> {travellers} traveller(s)</strong>}
-          {month && <> in <strong className="text-ink">{month}</strong></>}.{" "}
+          Your enquiry{type && <> for <strong className="text-ink">{type.toLowerCase()}</strong></>}
+          {travellers && <> for <strong className="text-ink">{travellers}</strong></>}
+          {month && <> in <strong className="text-ink">{month}</strong></>}. Dates and availability are confirmed with your quote.{" "}
           <a href={whatsappLink(contact, quoteMessage)} target="_blank" rel="noopener" className="font-bold text-gold-deep underline underline-offset-4">
             Get a price for these dates
           </a>

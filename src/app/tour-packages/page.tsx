@@ -4,6 +4,7 @@ import { Suspense } from "react";
 import { CityLinks } from "@/components/CityLinks";
 import { CtaBand } from "@/components/CtaBand";
 import { PackageExplorer } from "@/components/PackageExplorer";
+import { PackageCard } from "@/components/PackageCard";
 import { PageHero } from "@/components/PageHero";
 import { getContent } from "@/lib/content";
 import { imgUrl } from "@/lib/img";
@@ -22,7 +23,13 @@ export default async function ToursPage() {
     <>
       <PageHero eyebrow={page.eyebrow} title={page.heading} intro={page.intro} image={page.heroImage} crumbs={[{ name: "Tour Packages", href: "/tour-packages/" }]} />
       <section className="py-14 md:py-20">
-        <Suspense>
+        <Suspense fallback={
+          <div className="container-x">
+            <div className="grid gap-8 sm:grid-cols-2 lg:grid-cols-3">
+              {packages.map((pkg) => <PackageCard key={pkg.slug} pkg={pkg} chip={settings.uspChip} />)}
+            </div>
+          </div>
+        }>
           <PackageExplorer packages={packages} contact={contact} chip={settings.uspChip} />
         </Suspense>
       </section>
