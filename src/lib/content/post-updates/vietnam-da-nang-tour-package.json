@@ -1,0 +1,82 @@
+{
+  "_id": "post-vietnam-da-nang-tour-package",
+  "_type": "post",
+  "title": "Vietnam Da Nang Tour Package from India: Budget, Best Time & Highlights",
+  "slug": {
+    "_type": "slug",
+    "current": "vietnam-da-nang-tour-package-from-india"
+  },
+  "date": "2026-12-21",
+  "excerpt": "Why Da Nang is one of the best-value international holidays from India right now, what to see, when to go and how to plan your budget.",
+  "cover": {
+    "_type": "image",
+    "alt": "Visitors on the Golden Bridge held by giant stone hands at Ba Na Hills near Da Nang",
+    "_sanityAsset": "image@file://{{ROOT}}/public/photos/goldenBridge.jpg"
+  },
+  "packages": [
+    {
+      "_key": "p1",
+      "_type": "reference",
+      "_ref": "package-vietnam-da-nang-tour-package"
+    },
+    {
+      "_key": "p2",
+      "_type": "reference",
+      "_ref": "package-explore-vietnam"
+    }
+  ],
+  "sections": [
+    {
+      "_key": "a",
+      "_type": "postSection",
+      "heading": "Why Da Nang is on every Indian traveller's list",
+      "text": "A few years ago most Indian travellers thought of Vietnam only as Hanoi or Ho Chi Minh City. Today Da Nang, on the central coast, is one of the most searched short international holidays from India, and it is easy to see why. You get a clean, modern beach city, mountains a short drive away, an ancient lantern-lit town next door and some of the most photographed sights in South-East Asia, all without long road journeys between them.\nFor families and first-time international travellers, Da Nang works because it is compact. Your hotel, the beach, the riverfront and the night markets are all close together, so you spend your holiday seeing places rather than sitting in traffic. For couples and groups of friends, the mix of beach days, hill views and food streets keeps every day different."
+    },
+    {
+      "_key": "b",
+      "_type": "postSection",
+      "heading": "Top highlights in and around Da Nang",
+      "text": "These are the sights most visitors put on their list. Which of them are part of your package is confirmed with your quote.\n- Ba Na Hills and the Golden Bridge: a long cable-car ride climbs to a hill resort where the Golden Bridge appears to be held up by two giant stone hands. Go early for the clearest views.\n- My Khe Beach: a wide, sandy city beach that is lovely for a sunrise walk or a relaxed evening by the sea.\n- Marble Mountains: five limestone hills with caves, Buddhist shrines and viewpoints over the coast.\n- The Dragon Bridge and the Han River: the riverfront comes alive at night, when the city's bridges light up.\n- Hoi An Ancient Town: a short drive south, with yellow merchant houses, tailors, cafés and lanterns along the river.\n- Son Tra Peninsula: a green headland with sea views and the tall Lady Buddha statue overlooking the bay."
+    },
+    {
+      "_key": "c",
+      "_type": "postSection",
+      "heading": "Best time to visit Da Nang",
+      "text": "Central Vietnam has its own weather pattern, different from the north and the south. As a broad guide, the drier and sunnier months run from about February to August, which is the most popular time for beach holidays. Late spring and summer are hot, so plan outdoor sightseeing for mornings and evenings.\nAutumn and early winter bring the rainy season to the central coast, with heavier showers and the chance of storms. Travel is still possible and prices can be attractive, but keep a flexible plan. Weather changes from year to year, so our team will talk you through what to expect for the month you choose."
+    },
+    {
+      "_key": "d",
+      "_type": "postSection",
+      "heading": "Planning your budget",
+      "text": "A Da Nang holiday is one of the more affordable international trips from India, but the final cost depends on a few things you control:\n- Travel month: school holidays and long weekends in India push up flight fares, so booking early helps.\n- Hotel location: a beachfront hotel and a hotel near the river suit different travellers. Both are well connected.\n- Meals: our New Year sale package does not include meals, which gives you the freedom to eat where you like. Vietnamese street food is good value, and Indian and vegetarian restaurants are available in the city.\n- Shopping and extras: tailor-made clothes in Hoi An, spa visits and optional tours are where many travellers spend more than planned.\nKeep some local currency for street food, markets and small purchases, and carry a card for larger payments."
+    },
+    {
+      "_key": "e",
+      "_type": "postSection",
+      "heading": "What our Da Nang New Year sale package includes",
+      "text": "Our [Explore Vietnam (Da Nang) package](/tour-packages/vietnam-da-nang-tour-package/) is part of the My Trip World New Year Blockbuster Sale. The offer price is ₹39,999 against a regular ₹85,000, and it includes flight, hotel, transport and activities. Meals are not included.\nThe number of nights, the hotel and the exact activities are confirmed in your quote, along with applicable taxes. Because sale seats and rooms are limited, the offer price is subject to availability.\nIf you would rather combine Ho Chi Minh City and the island of Phu Quoc, see our tailor-made [Explore Vietnam package](/tour-packages/explore-vietnam/) as well."
+    },
+    {
+      "_key": "f",
+      "_type": "postSection",
+      "heading": "Documents and visa",
+      "text": "Indian passport holders need a visa for Vietnam. The process and fees can change, so we confirm the current requirements when you book and help you with the paperwork. Your passport should be valid for at least six months from your date of return. For a general checklist, read our guide to [documents for an international tour from India](/blog/documents-for-international-tour-from-india/)."
+    },
+    {
+      "_key": "g",
+      "_type": "postSection",
+      "heading": "Tips for a smooth trip",
+      "text": "- Carry light cotton clothes, a light rain jacket and comfortable walking shoes. Pack something warmer for Ba Na Hills, which is cooler than the coast.\n- Keep a scarf or a shawl handy for temples and pagodas.\n- Download offline maps and a translation app before you leave India.\n- Start sightseeing early to beat the heat and the crowds at the Golden Bridge.\n- Buy travel insurance before you fly."
+    },
+    {
+      "_key": "h",
+      "_type": "postSection",
+      "heading": "Book your Da Nang holiday",
+      "text": "Da Nang is a holiday that suits almost everyone: easy to reach, easy to enjoy and good value. Send an enquiry from the package page, message us on WhatsApp or call our team, and we will share the full plan, the inclusions in writing and the final price for your dates.\nReady to go? [View the Da Nang package and enquire](/tour-packages/vietnam-da-nang-tour-package/)."
+    }
+  ],
+  "seo": {
+    "title": "Da Nang Tour from India: Budget & Best Time",
+    "description": "Planning a Vietnam Da Nang trip from India? Top sights, the best time to go, budget tips and what our New Year sale package includes."
+  }
+}

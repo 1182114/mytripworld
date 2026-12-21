@@ -91,9 +91,10 @@ function BulletList({ items, tone = "gold" }: { items: string[]; tone?: "gold" |
 
 export default async function PackagePage({ params }: PageProps<"/tour-packages/[slug]">) {
   const { slug } = await params;
-  const { packages, contact, settings } = await getContent();
+  const { packages, contact, settings, posts } = await getContent();
   const pkg = packages.find((p) => p.slug === slug);
   if (!pkg) notFound();
+  const guides = posts.filter((p) => p.packages.includes(pkg.slug));
 
   const url = `${siteUrl}/tour-packages/${pkg.slug}/`;
   const others = packages.filter((p) => p.slug !== pkg.slug).slice(0, 3);
@@ -313,6 +314,15 @@ export default async function PackagePage({ params }: PageProps<"/tour-packages/
               </Reveal>
             )}
 
+            {pkg.poster && (
+              <Reveal>
+                <Heading first={!pkg.highlightPoints.length && !pkg.departures.length && !pkg.includes.length}>{pkg.badge ? `${pkg.badge} offer` : "Offer poster"}</Heading>
+                <figure className="mt-6 max-w-sm overflow-hidden rounded-3xl bg-ink-soft shadow-[0_30px_60px_-40px_rgba(28,39,82,0.8)] ring-1 ring-ink/10">
+                  <Pic img={pkg.poster} sizes="(min-width: 640px) 384px, 100vw" className="aspect-[9/16] h-auto w-full object-cover" />
+                </figure>
+              </Reveal>
+            )}
+
             {/* 6. Destination-wise experiences */}
             {withExperiences.length > 0 && (
               <Reveal>
@@ -443,6 +453,22 @@ export default async function PackagePage({ params }: PageProps<"/tour-packages/
                 <div className="mt-6">
                   <Faq items={pkg.faqs} />
                 </div>
+              </Reveal>
+            )}
+
+            {guides.length > 0 && (
+              <Reveal>
+                <Heading>Travel guides for this trip</Heading>
+                <ul className="mt-6 space-y-3">
+                  {guides.map((g) => (
+                    <li key={g.slug}>
+                      <Link href={`/blog/${g.slug}/`} className="card card-hover flex items-center justify-between gap-4 p-5 text-[0.98rem] font-bold text-ink">
+                        {g.title}
+                        <span aria-hidden className="text-gold-deep">→</span>
+                      </Link>
+                    </li>
+                  ))}
+                </ul>
               </Reveal>
             )}
           </div>

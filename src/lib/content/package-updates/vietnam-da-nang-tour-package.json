@@ -1,0 +1,313 @@
+{
+  "slug": "vietnam-da-nang-tour-package",
+  "id": "package-vietnam-da-nang-tour-package",
+  "sources": [
+    "New Year Blockbuster Sale poster and brief (2026-12-19)"
+  ],
+  "notes": [
+    "TODO(Kriti): confirm number of nights/days, hotel category and the exact activities; none were in the brief, so duration is left blank.",
+    "TODO(Kriti): confirm the offer is per person with GST/TCS extra (site convention); the poster does not say.",
+    "No departure dates shown (owner rule).",
+    "Separate from the existing 'explore-vietnam' (Ho Chi Minh City & Phu Quoc, price on request)."
+  ],
+  "expected": {},
+  "set": {},
+  "create": {
+    "_id": "package-vietnam-da-nang-tour-package",
+    "_type": "package",
+    "slug": {
+      "_type": "slug",
+      "current": "vietnam-da-nang-tour-package"
+    },
+    "title": "Explore Vietnam (Da Nang)",
+    "kicker": "New Year Blockbuster Sale",
+    "badge": "New Year Sale",
+    "tagline": "Beaches, Ba Na Hills and the Golden Bridge in central Vietnam.",
+    "kind": "tour",
+    "featured": true,
+    "order": -4,
+    "countries": [
+      "Vietnam"
+    ],
+    "countriesCount": 1,
+    "places": [
+      "Da Nang"
+    ],
+    "price": 39999,
+    "wasPrice": 85000,
+    "priceTerms": {
+      "basis": "per person",
+      "note": "Applicable GST/TCS extra. Final price, travel dates and tax breakdown are confirmed in your quote."
+    },
+    "summary": "Da Nang, Vietnam on our New Year Blockbuster Sale: flight, hotel, transport and activities included. Offer ₹39,999 (was ₹85,000). Meals are not included.",
+    "overview": [
+      "Da Nang is central Vietnam's beach city: a long sandy coastline, the Marble Mountains, the Dragon Bridge over the Han River and, up in Ba Na Hills, the famous Golden Bridge held up by two giant stone hands.",
+      "This New Year Blockbuster Sale package includes your flight, hotel, transport and activities. Meals are not included, so you are free to try Da Nang's street food and seafood restaurants at your own pace.",
+      "The number of nights, hotel and the exact list of activities are confirmed with your quote. Ask our team for the full day-by-day plan for your travel month."
+    ],
+    "highlights": [
+      {
+        "_key": "h1",
+        "_type": "highlight",
+        "place": "Ba Na Hills & the Golden Bridge",
+        "text": "A cable-car ride up to the hill resort and the bridge held by two giant stone hands."
+      },
+      {
+        "_key": "h2",
+        "_type": "highlight",
+        "place": "My Khe Beach",
+        "text": "Da Nang's best-known city beach, for sunrise walks and evenings by the sea."
+      },
+      {
+        "_key": "h3",
+        "_type": "highlight",
+        "place": "Marble Mountains",
+        "text": "Limestone hills with caves, pagodas and viewpoints over the coast."
+      },
+      {
+        "_key": "h4",
+        "_type": "highlight",
+        "place": "Dragon Bridge & the Han River",
+        "text": "The city lit up at night along the riverfront."
+      },
+      {
+        "_key": "h5",
+        "_type": "highlight",
+        "place": "Hoi An Ancient Town",
+        "text": "Lantern-lit old streets a short drive south of Da Nang."
+      }
+    ],
+    "includes": [
+      "Flight",
+      "Hotel",
+      "Transport",
+      "Activities"
+    ],
+    "excludes": [
+      "Meals",
+      "Visa fees",
+      "Personal expenses",
+      "Any service not specifically mentioned under inclusions",
+      "Applicable GST/TCS extra; final breakdown confirmed in your quote."
+    ],
+    "importantInfo": [
+      "Offer price is subject to availability.",
+      "Travel dates, number of nights, hotels and activities are confirmed with your quote.",
+      "Hotel check-in and check-out will be according to hotel policy.",
+      "Customers are advised to arrange suitable travel insurance."
+    ],
+    "visaInfo": [
+      "Passport should be valid for 6 months or more from the date of return.",
+      "Visa requirements can change; our team confirms the current process and documents when you book."
+    ],
+    "terms": [
+      "All bookings are subject to availability and confirmation.",
+      "A 50% advance payment is required to confirm the booking. The remaining 50% must be paid at least 25 days before departure.",
+      "The customer must follow the instructions of the tour manager/representatives and maintain punctuality throughout the tour.",
+      "My Trip World shall not be responsible for services missed due to delays caused by the traveller.",
+      "In case a package is affected by natural calamities, weather conditions or circumstances beyond the company's reasonable control, the company will make reasonable efforts to provide alternatives subject to arrangements with its vendors and travel partners.",
+      "My Trip World does not own or directly control airlines, hotels, restaurants, coaches or other third-party facilities included in the tour and therefore cannot be held responsible for failures attributable to independent suppliers where the company itself is not at fault.",
+      "Travellers are responsible for checking in for flights at the correct time and reporting for all pre-booked components of the holiday.",
+      "No refund or credit may be available for services missed because of the traveller's failure to report on time.",
+      "Travellers must behave responsibly and comply with applicable laws and regulations throughout the journey.",
+      "Any traveller whose behaviour creates a safety concern, causes serious disruption or violates applicable laws may be removed from the tour without refund.",
+      "Travellers will be responsible for damage or loss caused by their own actions.",
+      "Travellers should obtain suitable travel insurance covering relevant travel risks.",
+      "Personal belongings and baggage remain the responsibility of the traveller except where liability arises directly from the company's established negligence.",
+      "Smoking is prohibited in vehicles operated by the company. Smoking-room requests at hotels will remain subject to availability.",
+      "Government taxes and statutory charges will be payable as applicable.",
+      "Booking the package constitutes acceptance of My Trip World's booking conditions, privacy policy and applicable terms of service."
+    ],
+    "faqs": [
+      {
+        "_key": "f1",
+        "_type": "faqItem",
+        "question": "What does the Da Nang package include?",
+        "answer": "The New Year Blockbuster Sale offer includes flight, hotel, transport and activities. The exact activities are confirmed with your quote."
+      },
+      {
+        "_key": "f2",
+        "_type": "faqItem",
+        "question": "Are meals included?",
+        "answer": "No. Meals are not included in this package."
+      },
+      {
+        "_key": "f3",
+        "_type": "faqItem",
+        "question": "Is the ₹39,999 price per person?",
+        "answer": "The offer price is per person. Applicable GST/TCS is extra; the final price and tax breakdown are confirmed in your quote."
+      },
+      {
+        "_key": "f4",
+        "_type": "faqItem",
+        "question": "When can I travel?",
+        "answer": "Travel dates and availability are confirmed with your enquiry. Tell our team your preferred travel month."
+      }
+    ],
+    "cover": {
+      "_type": "image",
+      "alt": "The Golden Bridge held by giant stone hands at Ba Na Hills, Da Nang, Vietnam",
+      "_sanityAsset": "image@file://{{ROOT}}/public/photos/goldenBridge.jpg"
+    },
+    "poster": {
+      "_type": "image",
+      "alt": "Explore Vietnam (Da Nang) New Year Blockbuster Sale poster: flight, hotel, transport and activities, offer price ₹39,999",
+      "_sanityAsset": "image@file://{{ROOT}}/public/promos/new-year-sale-vietnam-da-nang.jpg"
+    },
+    "ctaHeading": "Ready for Da Nang?",
+    "ctaText": "Book Explore Vietnam (Da Nang) on the New Year Blockbuster Sale with My Trip World.",
+    "seo": {
+      "title": "Vietnam Da Nang Tour Package from India",
+      "description": "Da Nang, Vietnam tour package from India with flight, hotel, transport and activities. New Year sale ₹39,999 per person (was ₹85,000); taxes extra."
+    }
+  },
+  "fallback": {
+    "_id": "package-vietnam-da-nang-tour-package",
+    "_type": "package",
+    "slug": {
+      "_type": "slug",
+      "current": "vietnam-da-nang-tour-package"
+    },
+    "title": "Explore Vietnam (Da Nang)",
+    "kicker": "New Year Blockbuster Sale",
+    "badge": "New Year Sale",
+    "tagline": "Beaches, Ba Na Hills and the Golden Bridge in central Vietnam.",
+    "kind": "tour",
+    "featured": true,
+    "order": -4,
+    "countries": [
+      "Vietnam"
+    ],
+    "countriesCount": 1,
+    "places": [
+      "Da Nang"
+    ],
+    "price": 39999,
+    "wasPrice": 85000,
+    "priceTerms": {
+      "basis": "per person",
+      "note": "Applicable GST/TCS extra. Final price, travel dates and tax breakdown are confirmed in your quote."
+    },
+    "summary": "Da Nang, Vietnam on our New Year Blockbuster Sale: flight, hotel, transport and activities included. Offer ₹39,999 (was ₹85,000). Meals are not included.",
+    "overview": [
+      "Da Nang is central Vietnam's beach city: a long sandy coastline, the Marble Mountains, the Dragon Bridge over the Han River and, up in Ba Na Hills, the famous Golden Bridge held up by two giant stone hands.",
+      "This New Year Blockbuster Sale package includes your flight, hotel, transport and activities. Meals are not included, so you are free to try Da Nang's street food and seafood restaurants at your own pace.",
+      "The number of nights, hotel and the exact list of activities are confirmed with your quote. Ask our team for the full day-by-day plan for your travel month."
+    ],
+    "highlights": [
+      {
+        "_key": "h1",
+        "_type": "highlight",
+        "place": "Ba Na Hills & the Golden Bridge",
+        "text": "A cable-car ride up to the hill resort and the bridge held by two giant stone hands."
+      },
+      {
+        "_key": "h2",
+        "_type": "highlight",
+        "place": "My Khe Beach",
+        "text": "Da Nang's best-known city beach, for sunrise walks and evenings by the sea."
+      },
+      {
+        "_key": "h3",
+        "_type": "highlight",
+        "place": "Marble Mountains",
+        "text": "Limestone hills with caves, pagodas and viewpoints over the coast."
+      },
+      {
+        "_key": "h4",
+        "_type": "highlight",
+        "place": "Dragon Bridge & the Han River",
+        "text": "The city lit up at night along the riverfront."
+      },
+      {
+        "_key": "h5",
+        "_type": "highlight",
+        "place": "Hoi An Ancient Town",
+        "text": "Lantern-lit old streets a short drive south of Da Nang."
+      }
+    ],
+    "includes": [
+      "Flight",
+      "Hotel",
+      "Transport",
+      "Activities"
+    ],
+    "excludes": [
+      "Meals",
+      "Visa fees",
+      "Personal expenses",
+      "Any service not specifically mentioned under inclusions",
+      "Applicable GST/TCS extra; final breakdown confirmed in your quote."
+    ],
+    "importantInfo": [
+      "Offer price is subject to availability.",
+      "Travel dates, number of nights, hotels and activities are confirmed with your quote.",
+      "Hotel check-in and check-out will be according to hotel policy.",
+      "Customers are advised to arrange suitable travel insurance."
+    ],
+    "visaInfo": [
+      "Passport should be valid for 6 months or more from the date of return.",
+      "Visa requirements can change; our team confirms the current process and documents when you book."
+    ],
+    "terms": [
+      "All bookings are subject to availability and confirmation.",
+      "A 50% advance payment is required to confirm the booking. The remaining 50% must be paid at least 25 days before departure.",
+      "The customer must follow the instructions of the tour manager/representatives and maintain punctuality throughout the tour.",
+      "My Trip World shall not be responsible for services missed due to delays caused by the traveller.",
+      "In case a package is affected by natural calamities, weather conditions or circumstances beyond the company's reasonable control, the company will make reasonable efforts to provide alternatives subject to arrangements with its vendors and travel partners.",
+      "My Trip World does not own or directly control airlines, hotels, restaurants, coaches or other third-party facilities included in the tour and therefore cannot be held responsible for failures attributable to independent suppliers where the company itself is not at fault.",
+      "Travellers are responsible for checking in for flights at the correct time and reporting for all pre-booked components of the holiday.",
+      "No refund or credit may be available for services missed because of the traveller's failure to report on time.",
+      "Travellers must behave responsibly and comply with applicable laws and regulations throughout the journey.",
+      "Any traveller whose behaviour creates a safety concern, causes serious disruption or violates applicable laws may be removed from the tour without refund.",
+      "Travellers will be responsible for damage or loss caused by their own actions.",
+      "Travellers should obtain suitable travel insurance covering relevant travel risks.",
+      "Personal belongings and baggage remain the responsibility of the traveller except where liability arises directly from the company's established negligence.",
+      "Smoking is prohibited in vehicles operated by the company. Smoking-room requests at hotels will remain subject to availability.",
+      "Government taxes and statutory charges will be payable as applicable.",
+      "Booking the package constitutes acceptance of My Trip World's booking conditions, privacy policy and applicable terms of service."
+    ],
+    "faqs": [
+      {
+        "_key": "f1",
+        "_type": "faqItem",
+        "question": "What does the Da Nang package include?",
+        "answer": "The New Year Blockbuster Sale offer includes flight, hotel, transport and activities. The exact activities are confirmed with your quote."
+      },
+      {
+        "_key": "f2",
+        "_type": "faqItem",
+        "question": "Are meals included?",
+        "answer": "No. Meals are not included in this package."
+      },
+      {
+        "_key": "f3",
+        "_type": "faqItem",
+        "question": "Is the ₹39,999 price per person?",
+        "answer": "The offer price is per person. Applicable GST/TCS is extra; the final price and tax breakdown are confirmed in your quote."
+      },
+      {
+        "_key": "f4",
+        "_type": "faqItem",
+        "question": "When can I travel?",
+        "answer": "Travel dates and availability are confirmed with your enquiry. Tell our team your preferred travel month."
+      }
+    ],
+    "cover": {
+      "_type": "image",
+      "alt": "The Golden Bridge held by giant stone hands at Ba Na Hills, Da Nang, Vietnam",
+      "_sanityAsset": "image@file://{{ROOT}}/public/photos/goldenBridge.jpg"
+    },
+    "poster": {
+      "_type": "image",
+      "alt": "Explore Vietnam (Da Nang) New Year Blockbuster Sale poster: flight, hotel, transport and activities, offer price ₹39,999",
+      "_sanityAsset": "image@file://{{ROOT}}/public/promos/new-year-sale-vietnam-da-nang.jpg"
+    },
+    "ctaHeading": "Ready for Da Nang?",
+    "ctaText": "Book Explore Vietnam (Da Nang) on the New Year Blockbuster Sale with My Trip World.",
+    "seo": {
+      "title": "Vietnam Da Nang Tour Package from India",
+      "description": "Da Nang, Vietnam tour package from India with flight, hotel, transport and activities. New Year sale ₹39,999 per person (was ₹85,000); taxes extra."
+    }
+  }
+}

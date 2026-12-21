@@ -1,6 +1,6 @@
 import { mapContent } from "./map";
 import { loadRawDocs } from "./source";
-import { applyPackageUpdates } from "./package-updates";
+import { applyPackageUpdates, applyPostUpdates } from "./package-updates";
 import { applyGalleryUpdates } from "./gallery-updates";
 import type { City, Content } from "./types";
 
@@ -10,7 +10,7 @@ let cached: Promise<Content> | undefined;
 
 /** All website content, loaded once per build. Throws (and stops the build) if anything required is missing. */
 export function getContent(): Promise<Content> {
-  cached ??= loadRawDocs().then(({ docs, mode }) => mapContent(applyGalleryUpdates(applyPackageUpdates(docs, mode === "seed"))));
+  cached ??= loadRawDocs().then(({ docs, mode }) => mapContent(applyGalleryUpdates(applyPostUpdates(applyPackageUpdates(docs, mode === "seed")))));
   return cached;
 }
 

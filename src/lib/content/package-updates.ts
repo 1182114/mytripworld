@@ -40,3 +40,19 @@ export function applyPackageUpdates(docs: RawDoc[], seed = false): RawDoc[] {
   }
   return updated;
 }
+
+/**
+ * Blog articles written in the repo, pending CMS sync. Each JSON file in post-updates/
+ * is a complete "post" document; it is added only when no published post uses its
+ * web address, so an article later published in the admin panel takes over.
+ */
+export function applyPostUpdates(docs: RawDoc[]): RawDoc[] {
+  const updated = [...docs];
+  const directory = path.join(process.cwd(), "src", "lib", "content", "post-updates");
+  for (const file of readdirSync(directory).filter((f) => f.endsWith(".json")).sort()) {
+    const post = JSON.parse(readFileSync(path.join(directory, file), "utf8")) as RawDoc & { slug: { current: string } };
+    const exists = updated.some((d) => d._type === "post" && !d._id.startsWith("drafts.") && (d.slug as { current?: string } | undefined)?.current === post.slug.current);
+    if (!exists) updated.push({ ...post, _type: "post" });
+  }
+  return updated;
+}

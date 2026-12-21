@@ -24,6 +24,7 @@ export function sources(img: Img): { webp?: string; fallback?: string } {
   }
   const base = img.src.replace(/\.\w+$/, "");
   if (img.src.startsWith("/photos/")) return { webp: `${base}-800.webp 800w, ${base}.webp 1600w`, fallback: `${base}-800.jpg 800w, ${base}.jpg 1600w` };
+  if (img.src.startsWith("/promos/")) return { webp: `${base}-540.webp 540w, ${base}.webp 1080w` };
   if (img.src.startsWith("/gallery/")) return { webp: `${base}-500.webp 500w, ${base}.webp 1000w` };
   if (img.src === "/hero.jpg") return { webp: "/hero-900.webp 900w, /hero.webp 1672w", fallback: "/hero-900.jpg 900w, /hero.jpg 1672w" };
   if (img.src === "/logo.png") return { webp: "/logo.webp" };

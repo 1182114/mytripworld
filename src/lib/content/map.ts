@@ -248,6 +248,7 @@ export function mapContent(docs: RawDoc[]): Content {
         departures: [],
         faqs: faqList(d.faqs),
         cover,
+        poster: image(d.poster, `Package "${title}" → Sale poster`, `${title} sale poster`),
         gallery: images(d.gallery, `Package "${title}" → More photos`),
         ...seo(d, title, summary.slice(0, 160)),
         facts,

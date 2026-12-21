@@ -1,0 +1,333 @@
+{
+  "slug": "singapore-malaysia-thailand-singapore-airlines",
+  "id": "package-singapore-malaysia-thailand-singapore-airlines",
+  "sources": [
+    "New Year Blockbuster Sale poster and brief (2026-12-19)"
+  ],
+  "notes": [
+    "TODO(Kriti): confirm number of nights/days, hotel category and the exact activities; none were in the brief, so duration is left blank.",
+    "TODO(Kriti): confirm the offer is per person with GST/TCS extra (site convention); the poster does not say.",
+    "No departure dates shown (owner rule).",
+    "Overlaps the existing 'one-trip-3-countries' (₹89,999, 7N). TODO(Kriti): keep both, or retire the older one?"
+  ],
+  "expected": {},
+  "set": {},
+  "create": {
+    "_id": "package-singapore-malaysia-thailand-singapore-airlines",
+    "_type": "package",
+    "slug": {
+      "_type": "slug",
+      "current": "singapore-malaysia-thailand-singapore-airlines"
+    },
+    "title": "Singapore, Malaysia & Thailand with Singapore Airlines",
+    "kicker": "New Year Blockbuster Sale",
+    "badge": "New Year Sale",
+    "tagline": "Three countries in one trip, flying Singapore Airlines.",
+    "kind": "tour",
+    "featured": true,
+    "order": -3,
+    "countries": [
+      "Singapore",
+      "Malaysia",
+      "Thailand"
+    ],
+    "countriesCount": 3,
+    "places": [
+      "Singapore",
+      "Malaysia",
+      "Thailand"
+    ],
+    "price": 84999,
+    "wasPrice": 170000,
+    "priceTerms": {
+      "basis": "per person",
+      "note": "Applicable GST/TCS extra. Final price, travel dates and tax breakdown are confirmed in your quote."
+    },
+    "summary": "Explore Singapore, Malaysia and Thailand with Singapore Airlines: flight, hotel, transport and activity included. New Year offer ₹84,999 (was ₹1,70,000). Meals not included.",
+    "overview": [
+      "Singapore, Malaysia and Thailand sit close together, which makes them one of the easiest three-country holidays from India: a modern garden city, Kuala Lumpur's skyline and Thailand's beaches in a single trip.",
+      "This New Year Blockbuster Sale package flies with Singapore Airlines and includes your flight, hotel, transport and activity. Meals are not included.",
+      "The number of nights in each country, hotels and the exact activity list are confirmed with your quote."
+    ],
+    "stops": [
+      {
+        "_key": "sg",
+        "_type": "stop",
+        "name": "Singapore",
+        "country": "Singapore",
+        "summary": "Marina Bay, Gardens by the Bay and Sentosa.",
+        "image": {
+          "_type": "image",
+          "alt": "Marina Bay Sands and Gardens by the Bay in Singapore",
+          "_sanityAsset": "image@file://{{ROOT}}/public/photos/singapore.jpg"
+        }
+      },
+      {
+        "_key": "my",
+        "_type": "stop",
+        "name": "Kuala Lumpur",
+        "country": "Malaysia",
+        "summary": "The Petronas Towers, Batu Caves and Bukit Bintang.",
+        "image": {
+          "_type": "image",
+          "alt": "The Petronas Twin Towers over the Kuala Lumpur skyline at dusk",
+          "_sanityAsset": "image@file://{{ROOT}}/public/photos/petronas.jpg"
+        }
+      },
+      {
+        "_key": "th",
+        "_type": "stop",
+        "name": "Thailand",
+        "country": "Thailand",
+        "summary": "Beaches, island days and Andaman sunsets.",
+        "image": {
+          "_type": "image",
+          "alt": "Longtail boats on a turquoise beach in Thailand",
+          "_sanityAsset": "image@file://{{ROOT}}/public/photos/thailand.jpg"
+        }
+      }
+    ],
+    "includes": [
+      "Flight with Singapore Airlines",
+      "Hotel",
+      "Transport",
+      "Activity"
+    ],
+    "excludes": [
+      "Meals",
+      "Visa fees",
+      "Personal expenses",
+      "Any service not specifically mentioned under inclusions",
+      "Applicable GST/TCS extra; final breakdown confirmed in your quote."
+    ],
+    "importantInfo": [
+      "Offer price is subject to availability.",
+      "Travel dates, number of nights, hotels and activities are confirmed with your quote.",
+      "Hotel check-in and check-out will be according to hotel policy.",
+      "Customers are advised to arrange suitable travel insurance."
+    ],
+    "visaInfo": [
+      "Passport should be valid for 6 months or more from the date of return.",
+      "Visa requirements can change; our team confirms the current process and documents when you book."
+    ],
+    "terms": [
+      "All bookings are subject to availability and confirmation.",
+      "A 50% advance payment is required to confirm the booking. The remaining 50% must be paid at least 25 days before departure.",
+      "The customer must follow the instructions of the tour manager/representatives and maintain punctuality throughout the tour.",
+      "My Trip World shall not be responsible for services missed due to delays caused by the traveller.",
+      "In case a package is affected by natural calamities, weather conditions or circumstances beyond the company's reasonable control, the company will make reasonable efforts to provide alternatives subject to arrangements with its vendors and travel partners.",
+      "My Trip World does not own or directly control airlines, hotels, restaurants, coaches or other third-party facilities included in the tour and therefore cannot be held responsible for failures attributable to independent suppliers where the company itself is not at fault.",
+      "Travellers are responsible for checking in for flights at the correct time and reporting for all pre-booked components of the holiday.",
+      "No refund or credit may be available for services missed because of the traveller's failure to report on time.",
+      "Travellers must behave responsibly and comply with applicable laws and regulations throughout the journey.",
+      "Any traveller whose behaviour creates a safety concern, causes serious disruption or violates applicable laws may be removed from the tour without refund.",
+      "Travellers will be responsible for damage or loss caused by their own actions.",
+      "Travellers should obtain suitable travel insurance covering relevant travel risks.",
+      "Personal belongings and baggage remain the responsibility of the traveller except where liability arises directly from the company's established negligence.",
+      "Smoking is prohibited in vehicles operated by the company. Smoking-room requests at hotels will remain subject to availability.",
+      "Government taxes and statutory charges will be payable as applicable.",
+      "Booking the package constitutes acceptance of My Trip World's booking conditions, privacy policy and applicable terms of service."
+    ],
+    "faqs": [
+      {
+        "_key": "f1",
+        "_type": "faqItem",
+        "question": "Which airline is included?",
+        "answer": "This New Year offer is with Singapore Airlines. Flight routing and timings are confirmed with your quote."
+      },
+      {
+        "_key": "f2",
+        "_type": "faqItem",
+        "question": "Are meals included?",
+        "answer": "No. Meals are not included in this package."
+      },
+      {
+        "_key": "f3",
+        "_type": "faqItem",
+        "question": "Is the ₹84,999 price per person?",
+        "answer": "The offer price is per person. Applicable GST/TCS is extra; the final price and tax breakdown are confirmed in your quote."
+      },
+      {
+        "_key": "f4",
+        "_type": "faqItem",
+        "question": "How many nights is the trip?",
+        "answer": "The number of nights in each country is confirmed with your quote. Tell our team your preferred travel month."
+      }
+    ],
+    "cover": {
+      "_type": "image",
+      "alt": "The Merlion and Marina Bay Sands lit up at night in Singapore",
+      "_sanityAsset": "image@file://{{ROOT}}/public/photos/merlion.jpg"
+    },
+    "poster": {
+      "_type": "image",
+      "alt": "Explore Singapore, Malaysia & Thailand with Singapore Airlines New Year Blockbuster Sale poster, offer price ₹84,999",
+      "_sanityAsset": "image@file://{{ROOT}}/public/promos/new-year-sale-singapore-malaysia-thailand.jpg"
+    },
+    "ctaHeading": "Ready for three countries in one trip?",
+    "ctaText": "Book Singapore, Malaysia & Thailand with Singapore Airlines on the New Year Blockbuster Sale.",
+    "seo": {
+      "title": "Singapore Malaysia Thailand New Year Sale",
+      "description": "Singapore, Malaysia & Thailand tour from India with Singapore Airlines: flight, hotel, transport and activity. ₹84,999 per person (was ₹1,70,000); taxes extra."
+    }
+  },
+  "fallback": {
+    "_id": "package-singapore-malaysia-thailand-singapore-airlines",
+    "_type": "package",
+    "slug": {
+      "_type": "slug",
+      "current": "singapore-malaysia-thailand-singapore-airlines"
+    },
+    "title": "Singapore, Malaysia & Thailand with Singapore Airlines",
+    "kicker": "New Year Blockbuster Sale",
+    "badge": "New Year Sale",
+    "tagline": "Three countries in one trip, flying Singapore Airlines.",
+    "kind": "tour",
+    "featured": true,
+    "order": -3,
+    "countries": [
+      "Singapore",
+      "Malaysia",
+      "Thailand"
+    ],
+    "countriesCount": 3,
+    "places": [
+      "Singapore",
+      "Malaysia",
+      "Thailand"
+    ],
+    "price": 84999,
+    "wasPrice": 170000,
+    "priceTerms": {
+      "basis": "per person",
+      "note": "Applicable GST/TCS extra. Final price, travel dates and tax breakdown are confirmed in your quote."
+    },
+    "summary": "Explore Singapore, Malaysia and Thailand with Singapore Airlines: flight, hotel, transport and activity included. New Year offer ₹84,999 (was ₹1,70,000). Meals not included.",
+    "overview": [
+      "Singapore, Malaysia and Thailand sit close together, which makes them one of the easiest three-country holidays from India: a modern garden city, Kuala Lumpur's skyline and Thailand's beaches in a single trip.",
+      "This New Year Blockbuster Sale package flies with Singapore Airlines and includes your flight, hotel, transport and activity. Meals are not included.",
+      "The number of nights in each country, hotels and the exact activity list are confirmed with your quote."
+    ],
+    "stops": [
+      {
+        "_key": "sg",
+        "_type": "stop",
+        "name": "Singapore",
+        "country": "Singapore",
+        "summary": "Marina Bay, Gardens by the Bay and Sentosa.",
+        "image": {
+          "_type": "image",
+          "alt": "Marina Bay Sands and Gardens by the Bay in Singapore",
+          "_sanityAsset": "image@file://{{ROOT}}/public/photos/singapore.jpg"
+        }
+      },
+      {
+        "_key": "my",
+        "_type": "stop",
+        "name": "Kuala Lumpur",
+        "country": "Malaysia",
+        "summary": "The Petronas Towers, Batu Caves and Bukit Bintang.",
+        "image": {
+          "_type": "image",
+          "alt": "The Petronas Twin Towers over the Kuala Lumpur skyline at dusk",
+          "_sanityAsset": "image@file://{{ROOT}}/public/photos/petronas.jpg"
+        }
+      },
+      {
+        "_key": "th",
+        "_type": "stop",
+        "name": "Thailand",
+        "country": "Thailand",
+        "summary": "Beaches, island days and Andaman sunsets.",
+        "image": {
+          "_type": "image",
+          "alt": "Longtail boats on a turquoise beach in Thailand",
+          "_sanityAsset": "image@file://{{ROOT}}/public/photos/thailand.jpg"
+        }
+      }
+    ],
+    "includes": [
+      "Flight with Singapore Airlines",
+      "Hotel",
+      "Transport",
+      "Activity"
+    ],
+    "excludes": [
+      "Meals",
+      "Visa fees",
+      "Personal expenses",
+      "Any service not specifically mentioned under inclusions",
+      "Applicable GST/TCS extra; final breakdown confirmed in your quote."
+    ],
+    "importantInfo": [
+      "Offer price is subject to availability.",
+      "Travel dates, number of nights, hotels and activities are confirmed with your quote.",
+      "Hotel check-in and check-out will be according to hotel policy.",
+      "Customers are advised to arrange suitable travel insurance."
+    ],
+    "visaInfo": [
+      "Passport should be valid for 6 months or more from the date of return.",
+      "Visa requirements can change; our team confirms the current process and documents when you book."
+    ],
+    "terms": [
+      "All bookings are subject to availability and confirmation.",
+      "A 50% advance payment is required to confirm the booking. The remaining 50% must be paid at least 25 days before departure.",
+      "The customer must follow the instructions of the tour manager/representatives and maintain punctuality throughout the tour.",
+      "My Trip World shall not be responsible for services missed due to delays caused by the traveller.",
+      "In case a package is affected by natural calamities, weather conditions or circumstances beyond the company's reasonable control, the company will make reasonable efforts to provide alternatives subject to arrangements with its vendors and travel partners.",
+      "My Trip World does not own or directly control airlines, hotels, restaurants, coaches or other third-party facilities included in the tour and therefore cannot be held responsible for failures attributable to independent suppliers where the company itself is not at fault.",
+      "Travellers are responsible for checking in for flights at the correct time and reporting for all pre-booked components of the holiday.",
+      "No refund or credit may be available for services missed because of the traveller's failure to report on time.",
+      "Travellers must behave responsibly and comply with applicable laws and regulations throughout the journey.",
+      "Any traveller whose behaviour creates a safety concern, causes serious disruption or violates applicable laws may be removed from the tour without refund.",
+      "Travellers will be responsible for damage or loss caused by their own actions.",
+      "Travellers should obtain suitable travel insurance covering relevant travel risks.",
+      "Personal belongings and baggage remain the responsibility of the traveller except where liability arises directly from the company's established negligence.",
+      "Smoking is prohibited in vehicles operated by the company. Smoking-room requests at hotels will remain subject to availability.",
+      "Government taxes and statutory charges will be payable as applicable.",
+      "Booking the package constitutes acceptance of My Trip World's booking conditions, privacy policy and applicable terms of service."
+    ],
+    "faqs": [
+      {
+        "_key": "f1",
+        "_type": "faqItem",
+        "question": "Which airline is included?",
+        "answer": "This New Year offer is with Singapore Airlines. Flight routing and timings are confirmed with your quote."
+      },
+      {
+        "_key": "f2",
+        "_type": "faqItem",
+        "question": "Are meals included?",
+        "answer": "No. Meals are not included in this package."
+      },
+      {
+        "_key": "f3",
+        "_type": "faqItem",
+        "question": "Is the ₹84,999 price per person?",
+        "answer": "The offer price is per person. Applicable GST/TCS is extra; the final price and tax breakdown are confirmed in your quote."
+      },
+      {
+        "_key": "f4",
+        "_type": "faqItem",
+        "question": "How many nights is the trip?",
+        "answer": "The number of nights in each country is confirmed with your quote. Tell our team your preferred travel month."
+      }
+    ],
+    "cover": {
+      "_type": "image",
+      "alt": "The Merlion and Marina Bay Sands lit up at night in Singapore",
+      "_sanityAsset": "image@file://{{ROOT}}/public/photos/merlion.jpg"
+    },
+    "poster": {
+      "_type": "image",
+      "alt": "Explore Singapore, Malaysia & Thailand with Singapore Airlines New Year Blockbuster Sale poster, offer price ₹84,999",
+      "_sanityAsset": "image@file://{{ROOT}}/public/promos/new-year-sale-singapore-malaysia-thailand.jpg"
+    },
+    "ctaHeading": "Ready for three countries in one trip?",
+    "ctaText": "Book Singapore, Malaysia & Thailand with Singapore Airlines on the New Year Blockbuster Sale.",
+    "seo": {
+      "title": "Singapore Malaysia Thailand New Year Sale",
+      "description": "Singapore, Malaysia & Thailand tour from India with Singapore Airlines: flight, hotel, transport and activity. ₹84,999 per person (was ₹1,70,000); taxes extra."
+    }
+  }
+}

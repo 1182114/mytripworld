@@ -1,0 +1,86 @@
+{
+  "slug": "grand-mediterranean-msc-cruise",
+  "id": "package-grand-mediterranean-msc-cruise",
+  "sources": [
+    "New Year Blockbuster Sale poster and brief (2026-12-19)"
+  ],
+  "notes": [
+    "Same product as the Diwali sale cruise (3 countries, 7-night MSC, all meals, ₹1,99,999): updated for the New Year sale instead of duplicating it.",
+    "TODO(Kriti): confirm the 3 countries are still Italy, Spain & France and the cabin/flight details listed are unchanged.",
+    "Each field changes only while Sanity still holds the 'expected' value, so later CMS edits win."
+  ],
+  "expected": {
+    "title": "Grand Mediterranean Escape with MSC Cruise",
+    "kicker": "Diwali Celebration Sale",
+    "badge": "Diwali Sale",
+    "wasPrice": 300000,
+    "order": 1,
+    "includes": [
+      "2 International Flights with One Stop",
+      "7 Nights & 8 Days Stay on the Cruise in an Interior Cabin",
+      "All Meals on board (Breakfast, Lunch, Dinner & Evening Tea), entertainment featuring international artists, and swimming pools with slides and water games for all ages",
+      "Rome Airport to Port Shared Transport",
+      "Home City to Delhi Airport Pick-up & Drop by Shared / Public Transport",
+      "7 kg Cabin Bag & 20 kg Check-in Bag per Person"
+    ],
+    "seo": {
+      "description": "7-night MSC cruise covering Italy, Spain and France, with flights and all meals on board. Diwali sale price ₹1,99,999 per person + 5% GST + 2% TCS.",
+      "title": "MSC Mediterranean Cruise from India — Diwali Sale"
+    },
+    "poster": null,
+    "faqs": null,
+    "tagline": null
+  },
+  "set": {
+    "title": "Explore Europe: One Trip, 3 Countries with MSC Cruise",
+    "kicker": "New Year Blockbuster Sale",
+    "badge": "New Year Sale",
+    "tagline": "Sail with a luxury MSC cruise: flights, 7-night cruise, stay and all meals.",
+    "wasPrice": 375000,
+    "order": -1,
+    "includes": [
+      "2 International Flights with One Stop: Etihad Airways, Emirates or Qatar Airways",
+      "7 Nights & 8 Days Stay on the Cruise in an Interior Cabin",
+      "All Meals on board (Breakfast, Lunch, Dinner & Evening Tea), entertainment featuring international artists, and swimming pools with slides and water games for all ages",
+      "Rome Airport to Port Shared Transport",
+      "Home City to Delhi Airport Pick-up & Drop by Shared / Public Transport",
+      "7 kg Cabin Bag & 20 kg Check-in Bag per Person"
+    ],
+    "seo": {
+      "title": "Europe MSC Cruise Package — New Year Sale",
+      "description": "Italy, Spain & France on a 7-night MSC cruise from India: flights, stay and all meals on board. New Year offer ₹1,99,999 per person (was ₹3,75,000) + taxes."
+    },
+    "poster": {
+      "_type": "image",
+      "alt": "Explore Europe, one trip 3 countries, with luxury MSC Cruise New Year Blockbuster Sale poster, offer price ₹1,99,999",
+      "_sanityAsset": "image@file://{{ROOT}}/public/promos/new-year-sale-europe-msc-cruise.jpg"
+    },
+    "faqs": [
+      {
+        "_key": "f1",
+        "_type": "faqItem",
+        "question": "Are meals included on this package?",
+        "answer": "Yes. All meals on board the MSC cruise (breakfast, lunch, dinner and evening tea) are included. This is the only New Year Sale package that includes meals."
+      },
+      {
+        "_key": "f2",
+        "_type": "faqItem",
+        "question": "Which airlines fly on this package?",
+        "answer": "International flights are with Etihad Airways, Emirates or Qatar Airways; the airline for your dates is confirmed with your quote."
+      },
+      {
+        "_key": "f3",
+        "_type": "faqItem",
+        "question": "Is the ₹1,99,999 price per person?",
+        "answer": "Yes, per person. 5% GST and 2% TCS are extra; the final price and tax breakdown are confirmed in your quote."
+      },
+      {
+        "_key": "f4",
+        "_type": "faqItem",
+        "question": "When can I travel?",
+        "answer": "Sailing dates and availability are confirmed with your enquiry. Tell our team your preferred travel month."
+      }
+    ]
+  },
+  "fallback": null
+}

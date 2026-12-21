@@ -1,0 +1,106 @@
+{
+  "_id": "post-singapore-kuala-lumpur-bali",
+  "_type": "post",
+  "title": "Singapore, Kuala Lumpur & Bali Tour from India: Plan a 3-Country Holiday",
+  "slug": {
+    "_type": "slug",
+    "current": "singapore-kuala-lumpur-bali-tour-from-india"
+  },
+  "date": "2026-12-21",
+  "excerpt": "Two great Asian cities and an island to finish: how to plan Singapore, Kuala Lumpur and Bali from India, with sights, timing and budget tips.",
+  "cover": {
+    "_type": "image",
+    "alt": "Green rice terraces and palm trees in Ubud, Bali",
+    "_sanityAsset": "image@file://{{ROOT}}/public/photos/baliRice.jpg"
+  },
+  "packages": [
+    {
+      "_key": "p1",
+      "_type": "reference",
+      "_ref": "package-singapore-kuala-lumpur-bali-tour-package"
+    },
+    {
+      "_key": "p2",
+      "_type": "reference",
+      "_ref": "package-singapore-malaysia-thailand-singapore-airlines"
+    }
+  ],
+  "sections": [
+    {
+      "_key": "a",
+      "_type": "postSection",
+      "heading": "Why combine Singapore, Kuala Lumpur and Bali?",
+      "text": "Many Indian travellers love Singapore and Malaysia but want a few slower days at the end of the trip. Adding Bali does exactly that. You start with two energetic cities full of shopping, food and family attractions, then finish on an island known for temples, rice terraces, beaches and sunsets.\nIt is a route that works for honeymooners, families and groups of friends alike. And with Singapore Airlines on our New Year sale package, the journey itself is part of the comfort."
+    },
+    {
+      "_key": "b",
+      "_type": "postSection",
+      "heading": "Singapore: start in style",
+      "text": "Singapore is the perfect first stop: efficient, safe and easy to get around. Plan time for:\n- Marina Bay and Gardens by the Bay, especially in the evening when the Supertrees light up.\n- Sentosa Island, for beaches and family attractions.\n- Orchard Road for shopping, and Little India and the hawker centres for food."
+    },
+    {
+      "_key": "c",
+      "_type": "postSection",
+      "heading": "Kuala Lumpur: skyline, caves and food streets",
+      "text": "Kuala Lumpur, Malaysia's capital, is a short hop from Singapore. Most visitors take photos at the Petronas Twin Towers, climb to the temple cave at Batu Caves and spend an evening in Bukit Bintang. The city has excellent Indian food, so vegetarian travellers are well looked after."
+    },
+    {
+      "_key": "d",
+      "_type": "postSection",
+      "heading": "Bali: the island finale",
+      "text": "Bali is the reason many travellers choose this route. Popular experiences include:\n- Ubud, with its rice terraces, art markets and forest walks.\n- Sea temples such as Tanah Lot and Uluwatu, best seen around sunset.\n- Beaches and water sports around Nusa Dua and Kuta.\n- Waterfalls, swings and coffee plantations in the hills.\nBali traffic can be slow, so it is better to group sights by area than to rush across the island in one day. Which experiences are part of your package is confirmed with your quote."
+    },
+    {
+      "_key": "e",
+      "_type": "postSection",
+      "heading": "How the trip flows",
+      "text": "Most travellers on this route do the two cities first and keep Bali for the end, so the holiday finishes on a relaxed note. A typical flow is to arrive in Singapore, continue to Kuala Lumpur, then fly on to Bali before returning to India. Your exact routing, flight timings and the number of nights in each place are set out in your quote, so you know the plan before you pay.\nInter-country flights on this route are short, but airport time still adds up. A good rule is to keep the day you change countries light, with an easy evening walk or a market visit rather than a full sightseeing schedule."
+    },
+    {
+      "_key": "f",
+      "_type": "postSection",
+      "heading": "Who this trip suits",
+      "text": "- Honeymooners who want city fun followed by Bali's romantic villas and sunsets.\n- Families who want theme parks and shopping, with a calmer island stay at the end.\n- Friends' groups looking for food streets, nightlife and beach clubs.\n- Anyone who has done Singapore and Malaysia before and wants to add something new."
+    },
+    {
+      "_key": "g",
+      "_type": "postSection",
+      "heading": "Food for Indian travellers",
+      "text": "Singapore and Kuala Lumpur have a large Indian community, so Indian and vegetarian meals are easy to find. In Bali, Indian restaurants operate in the main tourist areas such as Kuta, Seminyak, Nusa Dua and Ubud, and many cafés offer vegetarian and vegan menus. As meals are not included, you are free to explore."
+    },
+    {
+      "_key": "h",
+      "_type": "postSection",
+      "heading": "Best time to go",
+      "text": "Singapore and Kuala Lumpur are warm year-round, with short showers. Bali is generally drier from about April to October and wetter from about November to March, though rain often comes in short bursts. Indian school holidays and the year-end period are the busiest, so early booking helps. Tell us your preferred month and we will advise."
+    },
+    {
+      "_key": "i",
+      "_type": "postSection",
+      "heading": "Budget and planning tips",
+      "text": "- Meals are not included in our New Year sale package, so set aside a daily food budget. Local food courts are excellent value.\n- Carry some Singapore dollars, Malaysian ringgit and Indonesian rupiah for small purchases.\n- Leave room for optional extras such as theme parks, spas and water sports.\n- Light clothes, sunscreen and a sarong or scarf for temple visits are essential in Bali."
+    },
+    {
+      "_key": "j",
+      "_type": "postSection",
+      "heading": "Our New Year sale package",
+      "text": "Our [Singapore, Malaysia & Indonesia with Singapore Airlines package](/tour-packages/singapore-kuala-lumpur-bali-tour-package/) covers Singapore, Kuala Lumpur and Bali. On the My Trip World New Year Blockbuster Sale it is priced at ₹99,999 against a regular ₹2,00,000, including flight, hotel, transport and activity. Meals are not included.\nThe number of nights in each city, the hotels and the exact activities are confirmed in your quote with applicable taxes. Sale prices depend on availability.\nPrefer a beach in Thailand instead of Bali? Compare it with our [Singapore, Malaysia & Thailand package](/tour-packages/singapore-malaysia-thailand-singapore-airlines/)."
+    },
+    {
+      "_key": "k",
+      "_type": "postSection",
+      "heading": "Documents and visas",
+      "text": "Entry rules for Indian passport holders differ for Singapore, Malaysia and Indonesia and can change at short notice. Our team checks the current requirements for your dates and helps with the paperwork. Your passport should be valid for at least six months from your return date. Read our list of [documents for an international tour from India](/blog/documents-for-international-tour-from-india/)."
+    },
+    {
+      "_key": "l",
+      "_type": "postSection",
+      "heading": "Ready to plan?",
+      "text": "Cities, culture and an island escape in one holiday is hard to beat. Send an enquiry from the package page, message us on WhatsApp or call our team, and we will share the full plan, the inclusions in writing and the final price for your dates.\n[View the Singapore, Kuala Lumpur & Bali package](/tour-packages/singapore-kuala-lumpur-bali-tour-package/)."
+    }
+  ],
+  "seo": {
+    "title": "Singapore, KL & Bali Tour from India",
+    "description": "Plan a Singapore, Kuala Lumpur & Bali holiday from India: top sights, best time to go, budget tips and our New Year sale offer with Singapore Airlines."
+  }
+}

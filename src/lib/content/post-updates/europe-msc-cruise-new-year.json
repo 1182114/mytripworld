@@ -1,0 +1,100 @@
+{
+  "_id": "post-europe-msc-cruise-new-year",
+  "_type": "post",
+  "title": "Europe with an MSC Cruise from India: One Trip, Three Countries",
+  "slug": {
+    "_type": "slug",
+    "current": "europe-msc-cruise-package-from-india"
+  },
+  "date": "2026-12-21",
+  "excerpt": "Why a Mediterranean MSC cruise is one of the most relaxed ways to see Europe from India, what life on board is like and what our New Year sale package includes.",
+  "cover": {
+    "_type": "image",
+    "alt": "A large cruise ship anchored off a white-sand beach in clear blue water",
+    "_sanityAsset": "image@file://{{ROOT}}/public/photos/cruiseShip.jpg"
+  },
+  "packages": [
+    {
+      "_key": "p1",
+      "_type": "reference",
+      "_ref": "package-grand-mediterranean-msc-cruise"
+    },
+    {
+      "_key": "p2",
+      "_type": "reference",
+      "_ref": "package-spain-italy-msc-cruise"
+    }
+  ],
+  "sections": [
+    {
+      "_key": "a",
+      "_type": "postSection",
+      "heading": "Why see Europe by cruise?",
+      "text": "A classic Europe tour means packing and unpacking every couple of days, long coach rides and early starts. A Mediterranean cruise changes that. You unpack once, your hotel moves with you, and you wake up in a new port most mornings. For families with children, senior travellers and anyone who wants Europe without the rush, it is one of the most relaxed ways to travel.\nIt is also easier to budget. On our MSC cruise package all meals on board are included, so one of the biggest daily costs of a Europe holiday is already covered."
+    },
+    {
+      "_key": "b",
+      "_type": "postSection",
+      "heading": "One trip, three countries",
+      "text": "Our New Year sale cruise covers three countries in a single 7-night voyage. Western Mediterranean routes typically call at ports in Italy, Spain and France, such as Barcelona, Marseille and Genoa, with Rome's port at Civitavecchia as a common start and end point. The exact route and port timings depend on the sailing and are confirmed in your quote.\nOn port days you can join a shore excursion, explore on your own or simply stay on board and enjoy a quiet ship."
+    },
+    {
+      "_key": "c",
+      "_type": "postSection",
+      "heading": "What life on board an MSC ship is like",
+      "text": "MSC Cruises is one of the world's largest cruise lines, and its ships are floating resorts. Depending on the ship, you can expect:\n- Buffet and main dining-room meals throughout the day.\n- Pools, water slides and play areas for children.\n- Evening shows, live music and entertainment by international artists.\n- A gym, walking track and sun decks with sea views.\nIndian travellers often ask about food. Large ships serve a wide international spread with plenty of vegetarian choices; if you have specific dietary needs, tell us when you book so we can pass them on."
+    },
+    {
+      "_key": "d",
+      "_type": "postSection",
+      "heading": "Cruise or land tour: which is right for you?",
+      "text": "A land tour lets you spend full days inside cities and see inland places such as Switzerland's mountains. A cruise covers more coastline with far less effort, includes your meals and entertainment, and suits travellers who prefer comfort over a packed schedule. Many travellers do a cruise first and a land tour on a later trip.\nIf you want both, ask us about combining a few hotel nights in Europe with your cruise, or see our [Europe tour planning guide](/blog/plan-europe-tour-from-india/)."
+    },
+    {
+      "_key": "e",
+      "_type": "postSection",
+      "heading": "Who this trip suits",
+      "text": "- Families with children, thanks to pools, kids' clubs and evening shows.\n- Senior travellers and parents, who can enjoy Europe without daily packing and long coach rides.\n- Couples looking for a relaxed, romantic first trip to Europe.\n- Groups who want to travel together but choose their own activities on port days."
+    },
+    {
+      "_key": "f",
+      "_type": "postSection",
+      "heading": "Flights from India",
+      "text": "Our package includes return international flights with one stop, with Etihad Airways, Emirates or Qatar Airways. These Gulf carriers connect well from major Indian cities to Europe, and their hubs make the journey comfortable even with a stopover. The airline for your dates is confirmed with your quote."
+    },
+    {
+      "_key": "g",
+      "_type": "postSection",
+      "heading": "Best time to cruise the Mediterranean",
+      "text": "The main Mediterranean cruise season runs from spring to autumn, when the weather is warm and the sea is calm. Summer is the busiest and warmest time; spring and early autumn are pleasant and often less crowded. Winter sailings are quieter and cooler. Ask our team which sailings are available on the sale for your preferred month."
+    },
+    {
+      "_key": "h",
+      "_type": "postSection",
+      "heading": "Budget and planning tips",
+      "text": "- Meals on board are included, but drinks, Wi-Fi, spa treatments and shopping are usually extra.\n- Shore excursions are optional; pick one or two that matter most to you and explore the rest on foot.\n- Cruise lines generally charge a daily service gratuity on board; check the current amount before you sail.\n- Carry some euros for port days.\n- Pack smart-casual clothes for evenings, comfortable shoes for port walks and a light jacket for windy decks."
+    },
+    {
+      "_key": "i",
+      "_type": "postSection",
+      "heading": "Our New Year sale MSC cruise package",
+      "text": "Our [Explore Europe: One Trip, 3 Countries with MSC Cruise package](/tour-packages/grand-mediterranean-msc-cruise/) is on the My Trip World New Year Blockbuster Sale at ₹1,99,999 against a regular ₹3,75,000. It includes flights, a 7-night cruise, stay and all meals. This is the only package in our New Year sale that includes meals.\nThe price is per person; applicable taxes, cabin type and sailing dates are confirmed in your quote, and sale prices are subject to availability.\nWant to know exactly what an MSC fare covers? Read [MSC cruise from India: what's included and what isn't](/blog/msc-cruise-from-india-whats-included/), or compare with our [Spain & Italy MSC cruise](/tour-packages/spain-italy-msc-cruise/)."
+    },
+    {
+      "_key": "j",
+      "_type": "postSection",
+      "heading": "Visa and documents",
+      "text": "Indian passport holders need a Schengen visa for a Mediterranean cruise that calls in Italy, Spain and France. Requirements and processing times can change, so apply well in advance; our team guides you through the documents after booking. Your passport should be valid for at least six months from your return date. See our guide to [documents for an international tour from India](/blog/documents-for-international-tour-from-india/)."
+    },
+    {
+      "_key": "k",
+      "_type": "postSection",
+      "heading": "Book your Europe cruise",
+      "text": "If you have always wanted to see Europe but worried about the pace, a cruise is the answer. Send an enquiry from the package page, message us on WhatsApp or call our team, and we will share the full plan, the inclusions in writing and the final price for your dates.\n[View the Europe MSC cruise package](/tour-packages/grand-mediterranean-msc-cruise/)."
+    }
+  ],
+  "seo": {
+    "title": "Europe MSC Cruise Package from India",
+    "description": "See three European countries on one 7-night MSC cruise from India: life on board, all-meals dining, planning tips and our New Year sale offer."
+  }
+}

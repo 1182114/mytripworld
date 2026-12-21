@@ -128,6 +128,8 @@ export type Package = {
   departures: { date: string; label: string; seatsLeft?: number; note?: string }[];
   faqs: Faq[];
   cover: Img;
+  /** Portrait sale poster (e.g. New Year sale artwork), shown full height on the package page. */
+  poster?: Img;
   gallery: Img[];
   seoTitle: string;
   seoDescription: string;
