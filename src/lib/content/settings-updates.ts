@@ -16,7 +16,7 @@ export function applySettingsUpdates(docs: RawDoc[]): RawDoc[] {
         image: {
           _type: "image",
           alt: "My Trip World New Year 2027 Blockbuster Sale: flight, hotel and transport in one offer price, starting from ₹39,999 for Vietnam, Singapore, Bali and Europe.",
-          _sanityAsset: "image@file://{{ROOT}}/public/promos/new-year-popup-2027-v2.jpg",
+          _sanityAsset: "image@file://{{ROOT}}/public/promos/new-year-popup-2027-v3.jpg",
         },
         link: "/tour-packages/",
       },
